@@ -2,7 +2,9 @@
 
 **A wiring helper for SPECS glasses: look at a cable to see what it does, and where it goes.**
 
-![The press and its console, with the title Loomen](docs/media/loomen-title-v1.jpg)
+[![The press and its console, with the title Loomen](docs/media/loomen-title-v1.jpg)](https://youtu.be/f7F67HR7Pm8)
+
+**[Watch the video](https://youtu.be/f7F67HR7Pm8)** (1 min 10 s, with sound)
 
 Open up a machine and every cable looks the same. Which ones carry dangerous voltage? Where does the loose one go? Loomen puts the answer on the cable itself, while both hands stay on the work.
 

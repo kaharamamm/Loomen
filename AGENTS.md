@@ -6,7 +6,7 @@ Loomen is a Lens for SPECS glasses that shows what each cable in a machine does 
 
 - Version 1. The Lens, its sounds and the contest video are finished and approved by the owner.
 - Entry for *Learn AR with SPECS*, round 3. Open until 26-01-2027 01:00 Istanbul time. Not submitted yet.
-- Next: the owner uploads the video to YouTube and submits. Then add the video link to the README.
+- The [video](https://youtu.be/f7F67HR7Pm8) is on YouTube. Next: the owner submits on Devpost.
 - Not done: tested on real glasses; wiring checked by an electrician; an About part inside the Lens (version, licences).
 
 ## Where things are
