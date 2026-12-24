@@ -1,0 +1,21 @@
+# Made by Lens Studio or an editor on each PC
+Cache/
+Support/
+Plugins/
+PluginsUserPreferences/
+Workspaces/
+.clad/
+.claude/
+.codex/
+.cursor/
+.run/
+.vscode/
+.mcp.json
+.virtual-scene.json
+ls-live-instance.json
+leaf_plugin_settings.json
+spk_debug_key.pem
+*.lock
+__pycache__/
+model/out/
+.DS_Store

@@ -1,0 +1,23 @@
+Loomen: parts made by others
+
+1. Barlow Semi Condensed (Assets/Fonts/BarlowSemiCondensed.ttf, model/font.ttf)
+   Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+   SIL Open Font License 1.1. Full text: licences/Barlow-OFL.txt
+
+2. InteractionKit 4.0.0 (Packages/InteractionKit.lspkg), and the files that
+   Lens Studio's own project template and material presets add
+   (Assets/Echopark.hdr, the graph shaders in Assets/Materials, the device
+   camera texture and render target)
+   Snap Inc. Provided with Lens Studio under Snap's terms for it:
+   https://www.snap.com/terms/lens-studio-license-agreement
+   Not covered by the MCVC Games License.
+   InteractionKit's One Euro filter carries this notice:
+   Copyright 2019 Inria.
+   BSD 3-Clause. Full text: licences/OneEuroFilter-BSD.txt
+
+3. Sounds (Assets/Sounds)
+   Made for Loomen with ElevenLabs on a paid plan, then edited by MCVC Games.
+
+Manuals named in devpost/wiring-facts.md belong to their makers. Only facts are
+used, in our own words. Product names there are trademarks of their owners, who
+have no connection with Loomen.

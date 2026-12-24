@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.scene -text
+*.esproj -text
+*.meta -text
+*.lspkg binary
+*.glb binary
+*.hdr binary
