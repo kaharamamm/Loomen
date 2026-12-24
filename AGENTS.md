@@ -26,7 +26,7 @@ Loomen is a Lens for SPECS glasses that shows what each cable in a machine does 
 - Every label, place and reason must trace to a line in `devpost/wiring-facts.md`, which cites a maker's manual.
 - The machine stays generic: no other company's name, logo, drawings, photos or screens.
 - Colour is never the only sign: danger has a bolt, a wrong place a cross, an open place corner brackets.
-- Change `Loomen.esproj` and `Scene.scene` through Lens Studio, not by hand. Never commit `.mcp.json` or `spk_debug_key.pem`.
+- Change `Loomen.esproj` and `Scene.scene` through Lens Studio, not by hand. Lens Studio adds its own block to `.gitattributes` and `.gitignore`; leave it there. Never commit `.mcp.json` or `spk_debug_key.pem`.
 - The owner decides on the look, on releases, on making this repository public and on submitting.
 - Commits carry no credit lines for assistants or tools.
 
